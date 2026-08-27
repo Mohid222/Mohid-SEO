@@ -44,7 +44,7 @@ SEO doesn't stop after implementation. I monitor performance, look at what is wo
 
 ## SEO Case Studies
 
-I’m building detailed case studies based on SEO projects I’ve worked on, covering the challenges identified, strategies developed, implementation, and outcomes.
+Explore practical SEO case studies covering the challenges identified, strategies developed, implementation, and measurable outcomes.
 
 | Project | Industry | Main SEO Focus |
 |---|---|---|
@@ -86,7 +86,7 @@ AEO, GEO, AI search visibility, structured content and creating content that is 
 
 ## SEO Projects and Resources
 
-I’m also building practical SEO resources covering areas such as:
+Practical SEO frameworks and resources will be added here as the portfolio develops, covering areas such as:
 
 - Technical SEO checklists
 - Keyword research
@@ -102,14 +102,11 @@ I’m also building practical SEO resources covering areas such as:
 
 ## What I’m Currently Working On
 
-- Building topical authority for websites
+- Building topical authority and content strategies
 - Improving organic search visibility
-- Creating search-intent-focused content
-- Improving internal linking and website structure
 - Finding low-competition keyword opportunities
-- Improving technical SEO
+- Strengthening technical SEO and website structure
 - Exploring AEO and AI search optimisation
-- Developing practical SEO strategies based on data
 
 ---
 
@@ -129,7 +126,7 @@ LinkedIn: www.linkedin.com/in/mohid-malik-7686m
 
 Email: jw0066999@gmail.com
 
-Portfolio:(https://github.com/Mohid-SEO/seo-case-studies)
+Portfolio: (https://github.com/Mohid-SEO/seo-case-studies)
 
 ---
 
