@@ -46,10 +46,10 @@ SEO doesn't stop after implementation. I monitor performance, look at what is wo
 
 I’m building detailed case studies based on SEO projects I’ve worked on, covering the challenges identified, strategies developed, implementation, and outcomes.
 
-| Project                                                               | Industry                          | Main SEO Focus                                                         |
-| --------------------------------------------------------------------- | --------------------------------- | ---------------------------------------------------------------------- |
-| **Healthcare Education Website — SEO Case Study**                     | Healthcare & Training             | Content Strategy, On-Page SEO, Topical Authority & Organic Growth      |
-| **Online Education & Professional Training Website — SEO Case Study** | Education & Professional Training | Keyword Research, Content Strategy, Topical Authority & Organic Growth |
+| Project | Industry | Main SEO Focus |
+|---|---|---|
+| [Healthcare Education Website — SEO Case Study](https://github.com/Mohid-SEO/seo-case-studies/tree/main/healthcare-education-seo) | Healthcare & Training | Content Strategy, On-Page SEO, Topical Authority & Organic Growth |
+| [Online Education & Professional Training Website — SEO Case Study](https://github.com/Mohid-SEO/seo-case-studies/blob/main/Online%20Education%20%26%20Professional%20Training%20Website%20%E2%80%94%20SEO%20Case%20Study) | Education & Professional Training | Keyword Research, Content Strategy, Topical Authority & Organic Growth |
 
 More detailed case studies will be added as the portfolio develops.
 
