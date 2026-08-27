@@ -125,11 +125,11 @@ The goal is not just to rank. It is to attract the right people and give them a 
 
 ## Connect With Me
 
-LinkedIn: Add your LinkedIn profile here
+LinkedIn: www.linkedin.com/in/mohid-malik-7686m
 
-Email: Add your professional email here
+Email: jw0066999@gmail.com
 
-Portfolio: Coming soon
+Portfolio: [Coming soon](https://github.com/Mohid-SEO/seo-case-studies)
 
 ---
 
