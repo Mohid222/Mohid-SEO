@@ -44,15 +44,15 @@ SEO doesn't stop after implementation. I monitor performance, look at what is wo
 
 ## SEO Case Studies
 
-I’m building detailed case studies based on SEO projects I’ve worked on, covering the problems I identified, the strategies I used, the work carried out, and the results.
+I’m building detailed case studies based on SEO projects I’ve worked on, covering the challenges identified, strategies developed, implementation, and outcomes.
 
-| Project | Industry | Main SEO Focus |
-|---|---|---|
-| Healthcare SEO Case Study | Healthcare | Content Strategy, On-Page SEO and Topical Authority |
-| Education SEO Case Study | Education & CPD | Keyword Research, Content Clusters and Organic Growth |
-| E-commerce SEO Case Study | E-commerce | Technical SEO, Product SEO and Site Structure |
+| Project                                                               | Industry                          | Main SEO Focus                                                         |
+| --------------------------------------------------------------------- | --------------------------------- | ---------------------------------------------------------------------- |
+| **Healthcare Education Website — SEO Case Study**                     | Healthcare & Training             | Content Strategy, On-Page SEO, Topical Authority & Organic Growth      |
+| **Online Education & Professional Training Website — SEO Case Study** | Education & Professional Training | Keyword Research, Content Strategy, Topical Authority & Organic Growth |
 
 More detailed case studies will be added as the portfolio develops.
+
 
 ---
 
