@@ -129,7 +129,7 @@ LinkedIn: www.linkedin.com/in/mohid-malik-7686m
 
 Email: jw0066999@gmail.com
 
-Portfolio: [Coming soon](https://github.com/Mohid-SEO/seo-case-studies)
+Portfolio:(https://github.com/Mohid-SEO/seo-case-studies)
 
 ---
 
